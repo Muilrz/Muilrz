@@ -24,3 +24,15 @@ TECH_STACK
 <img src="https://img.shields.io/badge/TypeScript-0B1220?style=for-the-badge&logo=typescript&logoColor=3178C6" />
 <img src="https://img.shields.io/badge/Linux-0B1220?style=for-the-badge&logo=linux&logoColor=CBD5E1" />
 </p>
+
+
+
+
+---
+Technical Approach
+
+<img
+  src="./assets/Technical Architecture.png"
+  alt="Technical Architecture"
+  style="width: 100%; height: auto; display: block;"
+/>
