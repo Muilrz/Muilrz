@@ -11,7 +11,7 @@
     alt="AI instrument lab "
   />
 
-   
+
 </div>
 
 
@@ -38,13 +38,3 @@ TECH_STACK
 
 
 
-```
----
-Technical Approach
-
-<img
-  src="./assets/Technical Architecture.png"
-  alt="Technical Architecture"
-  style="width: 100%; height: auto; display: block;"
-/>
-```
