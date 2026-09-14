@@ -14,6 +14,17 @@
    
 </div>
 
+
+<div align="center">
+
+<img
+  src="./assets/engineering-intelligence.svg"
+  width="100%"
+  alt="Engineering Intelligence"
+/>
+
+</div>
+
 ---
 TECH_STACK
 <p>
@@ -27,7 +38,7 @@ TECH_STACK
 
 
 
-
+```
 ---
 Technical Approach
 
@@ -36,3 +47,4 @@ Technical Approach
   alt="Technical Architecture"
   style="width: 100%; height: auto; display: block;"
 />
+```
