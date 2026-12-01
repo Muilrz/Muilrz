@@ -135,8 +135,8 @@
     <clipPath id="mainClip"><rect x="24" y="24" width="852" height="492" rx="34"/></clipPath>
     <clipPath id="pill1"><rect width="154" height="46" rx="23"/></clipPath>
     <clipPath id="pill2"><rect width="154" height="46" rx="23"/></clipPath>
-    <clipPath id="pill3"><rect width="125" height="46" rx="23"/></clipPath>
-    <clipPath id="pill4"><rect width="125" height="46" rx="23"/></clipPath>
+    <clipPath id="pill3"><rect width="125" height="68" rx="19"/></clipPath>
+    <clipPath id="pill4"><rect width="125" height="68" rx="19"/></clipPath>
     <clipPath id="ctaClip"><rect width="170" height="56" rx="28"/></clipPath>
     <clipPath id="cardClip"><rect width="258" height="136" rx="28"/></clipPath>
     <clipPath id="waveClip"><rect x="44" y="58" width="812" height="116" rx="22"/></clipPath>
@@ -450,16 +450,22 @@
         <text x="77" y="29" text-anchor="middle" fill="#FFFFFF" fill-opacity="0.8" font-size="11.5">M.S. · Xiamen University</text>
       </g>
       <g transform="translate(328 0)">
-        <rect width="125" height="46" rx="23" fill="url(#glassFill)"/>
-        <g clip-path="url(#pill3)"><rect class="skill-sheen s3" x="-40" y="-8" width="26" height="64" fill="#FFFFFF" fill-opacity="0.18"/></g>
-        <rect x="0.7" y="0.7" width="123.6" height="44.6" rx="22.3" stroke="url(#glassStrokeLight)" stroke-width="1.4"/>
-        <text x="62.5" y="29" text-anchor="middle" fill="#FFFFFF" fill-opacity="0.8" font-size="12">Huawei · AI Intern</text>
+        <rect width="125" height="68" rx="19" fill="url(#glassFill)"/>
+        <g clip-path="url(#pill3)"><rect class="skill-sheen s3" x="-40" y="-8" width="26" height="84" fill="#FFFFFF" fill-opacity="0.18"/></g>
+        <rect x="0.7" y="0.7" width="123.6" height="66.6" rx="18.3" stroke="url(#glassStrokeLight)" stroke-width="1.4"/>
+        <text x="62.5" y="21" text-anchor="middle" fill="#FFFFFF" fill-opacity="0.9" font-size="12" font-weight="500">Huawei · AI Intern</text>
+        <path d="M15 29H110" stroke="#FFFFFF" stroke-opacity=".12"/>
+        <text x="62.5" y="43" text-anchor="middle" fill="#FFFFFF" fill-opacity=".68" font-size="9.6" letter-spacing="-.1">OpenHarmony · OS Dev</text>
+        <text x="62.5" y="56" text-anchor="middle" fill="#FFFFFF" fill-opacity=".68" font-size="9.6" letter-spacing="-.1">AI4UT · Code Review</text>
       </g>
       <g transform="translate(463 0)">
-        <rect width="125" height="46" rx="23" fill="url(#glassFill)"/>
-        <g clip-path="url(#pill4)"><rect class="skill-sheen s3" x="-40" y="-8" width="26" height="64" fill="#FFFFFF" fill-opacity="0.18"/></g>
-        <rect x="0.7" y="0.7" width="123.6" height="44.6" rx="22.3" stroke="url(#glassStrokeLight)" stroke-width="1.4"/>
-        <text x="62.5" y="29" text-anchor="middle" fill="#FFFFFF" fill-opacity="0.8" font-size="12">Typhur · AI Intern</text>
+        <rect width="125" height="68" rx="19" fill="url(#glassFill)"/>
+        <g clip-path="url(#pill4)"><rect class="skill-sheen s3" x="-40" y="-8" width="26" height="84" fill="#FFFFFF" fill-opacity="0.18"/></g>
+        <rect x="0.7" y="0.7" width="123.6" height="66.6" rx="18.3" stroke="url(#glassStrokeLight)" stroke-width="1.4"/>
+        <text x="62.5" y="21" text-anchor="middle" fill="#FFFFFF" fill-opacity="0.9" font-size="12" font-weight="500">Typhur · AI Intern</text>
+        <path d="M15 29H110" stroke="#FFFFFF" stroke-opacity=".12"/>
+        <text x="62.5" y="43" text-anchor="middle" fill="#FFFFFF" fill-opacity=".68" font-size="9.6" letter-spacing="-.1">AI4Design · AI4Channel</text>
+        <text x="62.5" y="56" text-anchor="middle" fill="#FFFFFF" fill-opacity=".68" font-size="9.6" letter-spacing="-.1">Data Platform · Data Ops</text>
       </g>
 
       <g transform="translate(598 -5)">
