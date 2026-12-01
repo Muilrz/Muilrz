@@ -1,4 +1,4 @@
-<svg width="900" height="540" viewBox="0 0 900 540" fill="none" xmlns="http://www.w3.org/2000/svg">
+<svg width="900" height="600" viewBox="0 0 900 600" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
     <style>
       @import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,400;0,500;0,600;1,500&amp;family=Source+Serif+4:ital,wght@1,400;1,500&amp;display=swap');
@@ -56,7 +56,7 @@
       @media (prefers-reduced-motion: reduce){*{animation:none!important}}
     </style>
 
-    <linearGradient id="background" x1="0" y1="0" x2="900" y2="540" gradientUnits="userSpaceOnUse">
+    <linearGradient id="background" x1="0" y1="0" x2="900" y2="600" gradientUnits="userSpaceOnUse">
       <stop stop-color="#050505"/>
       <stop offset="0.48" stop-color="#111111"/>
       <stop offset="1" stop-color="#030303"/>
@@ -131,22 +131,19 @@
       <circle cx="113" cy="152" r="0.8" fill="#FFFFFF" opacity="0.03"/>
     </pattern>
 
-    <clipPath id="frameClip"><rect width="900" height="540" rx="28"/></clipPath>
-    <clipPath id="mainClip"><rect x="24" y="24" width="852" height="492" rx="34"/></clipPath>
-    <clipPath id="pill1"><rect width="154" height="46" rx="23"/></clipPath>
-    <clipPath id="pill2"><rect width="154" height="46" rx="23"/></clipPath>
-    <clipPath id="pill3"><rect width="125" height="68" rx="19"/></clipPath>
-    <clipPath id="pill4"><rect width="125" height="68" rx="19"/></clipPath>
+    <clipPath id="frameClip"><rect width="900" height="600" rx="28"/></clipPath>
+    <clipPath id="mainClip"><rect x="24" y="24" width="852" height="552" rx="34"/></clipPath>
+    <clipPath id="experienceClip"><rect width="238" height="124" rx="17"/></clipPath>
     <clipPath id="ctaClip"><rect width="170" height="56" rx="28"/></clipPath>
     <clipPath id="cardClip"><rect width="258" height="136" rx="28"/></clipPath>
     <clipPath id="waveClip"><rect x="44" y="58" width="812" height="116" rx="22"/></clipPath>
   </defs>
 
   <g clip-path="url(#frameClip)">
-    <rect width="900" height="540" fill="url(#background)"/>
-    <rect class="glow-a" width="900" height="540" fill="url(#leftGlow)"/>
-    <rect class="glow-b" width="900" height="540" fill="url(#rightGlow)"/>
-    <rect width="900" height="540" fill="url(#grain)" opacity="0.65"/>
+    <rect width="900" height="600" fill="url(#background)"/>
+    <rect class="glow-a" width="900" height="600" fill="url(#leftGlow)"/>
+    <rect class="glow-b" width="900" height="600" fill="url(#rightGlow)"/>
+    <rect width="900" height="600" fill="url(#grain)" opacity="0.65"/>
 
     <g class="bloom-motion" opacity="0.58" filter="url(#blurLarge)">
       <ellipse cx="670" cy="350" rx="220" ry="82" transform="rotate(-18 670 350)" fill="#FFFFFF" fill-opacity="0.06"/>
@@ -154,11 +151,11 @@
       <ellipse cx="560" cy="450" rx="156" ry="54" transform="rotate(48 560 450)" fill="#FFFFFF" fill-opacity="0.04"/>
     </g>
 
-    <rect x="24" y="24" width="852" height="492" rx="34" fill="url(#glassFillStrong)" filter="url(#softShadow)"/>
+    <rect x="24" y="24" width="852" height="552" rx="34" fill="url(#glassFillStrong)" filter="url(#softShadow)"/>
     <g clip-path="url(#mainClip)">
-      <g class="border-scan"><rect x="-130" y="12" width="130" height="510" rx="30" fill="url(#scanBeam)" transform="skewX(-24)"/></g>
+      <g class="border-scan"><rect x="-130" y="12" width="130" height="570" rx="30" fill="url(#scanBeam)" transform="skewX(-24)"/></g>
     </g>
-    <rect x="24.7" y="24.7" width="850.6" height="490.6" rx="33.3" stroke="url(#glassStroke)" stroke-width="1.4"/>
+    <rect x="24.7" y="24.7" width="850.6" height="550.6" rx="33.3" stroke="url(#glassStroke)" stroke-width="1.4"/>
     <path d="M58 25H843" stroke="#FFFFFF" stroke-opacity="0.11"/>
 
     <!-- top nav -->
@@ -434,65 +431,70 @@
       <text class="intro-3 serif" x="521" y="337" fill="#FFFFFF" fill-opacity="0.76" font-size="24" font-weight="400">Muil793608902@163.com</text>
     </g>
 
-    <!-- info pills: outer group keeps the fixed position; inner group handles entrance animation -->
-    <g transform="translate(82 370)" class="display">
-      <g class="intro-5">
+    <!-- Education and experience: three independent project cards -->
+    <g class="display">
+      <g class="intro-4">
+        <text x="82" y="365" fill="#FFFFFF" fill-opacity=".52" font-size="10" letter-spacing="2">EDUCATION &amp; EXPERIENCE</text>
+        <g transform="translate(644 350)">
+          <rect width="174" height="24" rx="12" fill="#FFFFFF" fill-opacity=".035" stroke="#FFFFFF" stroke-opacity=".12"/>
+          <text x="87" y="16" text-anchor="middle" fill="#FFFFFF" fill-opacity=".75" font-size="10.5">B.S. · Sichuan University</text>
+        </g>
+      </g>
+      <g transform="translate(82 382)">
+        <g class="intro-5">
       <g transform="translate(0 0)">
-        <rect width="154" height="46" rx="23" fill="url(#glassFill)"/>
-        <g clip-path="url(#pill1)"><rect class="skill-sheen" x="-40" y="-8" width="26" height="64" fill="#FFFFFF" fill-opacity="0.18"/></g>
-        <rect x="0.7" y="0.7" width="152.6" height="44.6" rx="22.3" stroke="url(#glassStrokeLight)" stroke-width="1.4"/>
-        <text x="77" y="29" text-anchor="middle" fill="#FFFFFF" fill-opacity="0.8" font-size="11.5">B.S. · Sichuan University</text>
+        <rect width="238" height="124" rx="17" fill="url(#glassFill)"/>
+        <g clip-path="url(#experienceClip)"><g class="border-scan s2"><rect x="-48" y="-10" width="48" height="144" fill="url(#scanBeam)" transform="skewX(-20)"/></g></g>
+        <rect x=".7" y=".7" width="236.6" height="122.6" rx="16.3" fill="none" stroke="url(#glassStrokeLight)" stroke-width="1.4"/>
+        <circle cx="24" cy="25" r="13" fill="#FFFFFF" fill-opacity=".06" stroke="#FFFFFF" stroke-opacity=".13"/>
+        <path d="M0 4L9 0L18 4L9 8ZM3 6V12Q9 16 15 12V6" transform="translate(15 18)" fill="none" stroke="#FFFFFF" stroke-opacity=".76" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round"/>
+        <text x="45" y="23" fill="#FFFFFF" font-size="15.5" font-weight="500">Xiamen University</text>
+        <text x="45" y="39" fill="#FFFFFF" fill-opacity=".48" font-size="8.8" letter-spacing=".55">M.S. · RESEARCH</text>
+        <path d="M12 51H226" stroke="#FFFFFF" stroke-opacity=".09"/>
+        <g transform="translate(12 60)"><rect width="214" height="23" rx="7" fill="#FFFFFF" fill-opacity=".045" stroke="#FFFFFF" stroke-opacity=".10"/><text x="107" y="15" text-anchor="middle" fill="#FFFFFF" fill-opacity=".80" font-size="11.1">Instrument Control Software</text></g>
+        <g transform="translate(12 89)"><rect width="214" height="23" rx="7" fill="#FFFFFF" fill-opacity=".045" stroke="#FFFFFF" stroke-opacity=".10"/><text x="107" y="15" text-anchor="middle" fill="#FFFFFF" fill-opacity=".80" font-size="11.1">AI4Instruments · MIS</text></g>
       </g>
-      <g transform="translate(164 0)">
-        <rect width="154" height="46" rx="23" fill="url(#glassFill)"/>
-        <g clip-path="url(#pill2)"><rect class="skill-sheen s2" x="-40" y="-8" width="26" height="64" fill="#FFFFFF" fill-opacity="0.18"/></g>
-        <rect x="0.7" y="0.7" width="152.6" height="44.6" rx="22.3" stroke="url(#glassStrokeLight)" stroke-width="1.4"/>
-        <text x="77" y="29" text-anchor="middle" fill="#FFFFFF" fill-opacity="0.8" font-size="11.5">M.S. · Xiamen University</text>
+      <g transform="translate(249 0)">
+        <rect width="238" height="124" rx="17" fill="url(#glassFill)"/>
+        <g clip-path="url(#experienceClip)"><g class="border-scan s3"><rect x="-48" y="-10" width="48" height="144" fill="url(#scanBeam)" transform="skewX(-20)"/></g></g>
+        <rect x=".7" y=".7" width="236.6" height="122.6" rx="16.3" fill="none" stroke="url(#glassStrokeLight)" stroke-width="1.4"/>
+        <circle cx="24" cy="25" r="13" fill="#FFFFFF" fill-opacity=".06" stroke="#FFFFFF" stroke-opacity=".13"/>
+        <path d="M2 2H16V14H2ZM5 5H13M5 8H13M5 11H10" transform="translate(15 18)" fill="none" stroke="#FFFFFF" stroke-opacity=".76" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round"/>
+        <text x="45" y="23" fill="#FFFFFF" font-size="15.5" font-weight="500">Huawei</text>
+        <text x="45" y="39" fill="#FFFFFF" fill-opacity=".48" font-size="8.8" letter-spacing=".55">AI INTERN · OPENHARMONY</text>
+        <path d="M12 51H226" stroke="#FFFFFF" stroke-opacity=".09"/>
+        <g transform="translate(12 60)"><rect width="214" height="23" rx="7" fill="#FFFFFF" fill-opacity=".045" stroke="#FFFFFF" stroke-opacity=".10"/><text x="107" y="15" text-anchor="middle" fill="#FFFFFF" fill-opacity=".80" font-size="11.1">OpenHarmony · OS Dev</text></g>
+        <g transform="translate(12 89)"><rect width="103" height="23" rx="7" fill="#FFFFFF" fill-opacity=".045" stroke="#FFFFFF" stroke-opacity=".10"/><text x="51.5" y="15" text-anchor="middle" fill="#FFFFFF" fill-opacity=".80" font-size="11.1">AI4UT</text></g>
+        <g transform="translate(123 89)"><rect width="103" height="23" rx="7" fill="#FFFFFF" fill-opacity=".045" stroke="#FFFFFF" stroke-opacity=".10"/><text x="51.5" y="15" text-anchor="middle" fill="#FFFFFF" fill-opacity=".80" font-size="11.1">Code Review</text></g>
       </g>
-      <g transform="translate(328 0)">
-        <rect width="125" height="68" rx="19" fill="url(#glassFill)"/>
-        <g clip-path="url(#pill3)"><rect class="skill-sheen s3" x="-40" y="-8" width="26" height="84" fill="#FFFFFF" fill-opacity="0.18"/></g>
-        <rect x="0.7" y="0.7" width="123.6" height="66.6" rx="18.3" stroke="url(#glassStrokeLight)" stroke-width="1.4"/>
-        <text x="62.5" y="21" text-anchor="middle" fill="#FFFFFF" fill-opacity="0.9" font-size="12" font-weight="500">Huawei · AI Intern</text>
-        <path d="M15 29H110" stroke="#FFFFFF" stroke-opacity=".12"/>
-        <text x="62.5" y="43" text-anchor="middle" fill="#FFFFFF" fill-opacity=".68" font-size="9.6" letter-spacing="-.1">OpenHarmony · OS Dev</text>
-        <text x="62.5" y="56" text-anchor="middle" fill="#FFFFFF" fill-opacity=".68" font-size="9.6" letter-spacing="-.1">AI4UT · Code Review</text>
+      <g transform="translate(498 0)">
+        <rect width="238" height="124" rx="17" fill="url(#glassFill)"/>
+        <g clip-path="url(#experienceClip)"><g class="border-scan s4"><rect x="-48" y="-10" width="48" height="144" fill="url(#scanBeam)" transform="skewX(-20)"/></g></g>
+        <rect x=".7" y=".7" width="236.6" height="122.6" rx="16.3" fill="none" stroke="url(#glassStrokeLight)" stroke-width="1.4"/>
+        <circle cx="24" cy="25" r="13" fill="#FFFFFF" fill-opacity=".06" stroke="#FFFFFF" stroke-opacity=".13"/>
+        <path d="M2 14V3M2 14H17M5 11L9 6L12 9L17 2" transform="translate(15 18)" fill="none" stroke="#FFFFFF" stroke-opacity=".76" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round"/>
+        <text x="45" y="23" fill="#FFFFFF" font-size="15.5" font-weight="500">Typhur</text>
+        <text x="45" y="39" fill="#FFFFFF" fill-opacity=".48" font-size="8.8" letter-spacing=".55">AI INTERN · ENTERPRISE AI</text>
+        <path d="M12 51H226" stroke="#FFFFFF" stroke-opacity=".09"/>
+        <g transform="translate(12 60)"><rect width="103" height="23" rx="7" fill="#FFFFFF" fill-opacity=".045" stroke="#FFFFFF" stroke-opacity=".10"/><text x="51.5" y="15" text-anchor="middle" fill="#FFFFFF" fill-opacity=".80" font-size="11.1">AI4Design</text></g>
+        <g transform="translate(123 60)"><rect width="103" height="23" rx="7" fill="#FFFFFF" fill-opacity=".045" stroke="#FFFFFF" stroke-opacity=".10"/><text x="51.5" y="15" text-anchor="middle" fill="#FFFFFF" fill-opacity=".80" font-size="11.1">AI4Channel</text></g>
+        <g transform="translate(12 89)"><rect width="103" height="23" rx="7" fill="#FFFFFF" fill-opacity=".045" stroke="#FFFFFF" stroke-opacity=".10"/><text x="51.5" y="15" text-anchor="middle" fill="#FFFFFF" fill-opacity=".80" font-size="11.1">Data Platform</text></g>
+        <g transform="translate(123 89)"><rect width="103" height="23" rx="7" fill="#FFFFFF" fill-opacity=".045" stroke="#FFFFFF" stroke-opacity=".10"/><text x="51.5" y="15" text-anchor="middle" fill="#FFFFFF" fill-opacity=".80" font-size="11.1">Data Ops</text></g>
       </g>
-      <g transform="translate(463 0)">
-        <rect width="125" height="68" rx="19" fill="url(#glassFill)"/>
-        <g clip-path="url(#pill4)"><rect class="skill-sheen s3" x="-40" y="-8" width="26" height="84" fill="#FFFFFF" fill-opacity="0.18"/></g>
-        <rect x="0.7" y="0.7" width="123.6" height="66.6" rx="18.3" stroke="url(#glassStrokeLight)" stroke-width="1.4"/>
-        <text x="62.5" y="21" text-anchor="middle" fill="#FFFFFF" fill-opacity="0.9" font-size="12" font-weight="500">Typhur · AI Intern</text>
-        <path d="M15 29H110" stroke="#FFFFFF" stroke-opacity=".12"/>
-        <text x="62.5" y="43" text-anchor="middle" fill="#FFFFFF" fill-opacity=".68" font-size="9.6" letter-spacing="-.1">AI4Design · AI4Channel</text>
-        <text x="62.5" y="56" text-anchor="middle" fill="#FFFFFF" fill-opacity=".68" font-size="9.6" letter-spacing="-.1">Data Platform · Data Ops</text>
+        </g>
       </g>
-
-      <g transform="translate(598 -5)">
-        <rect width="170" height="56" rx="28" fill="url(#glassFillStrong)" filter="url(#shadow)"/>
-        <g clip-path="url(#ctaClip)"><g class="border-scan s3"><rect x="-52" y="-8" width="52" height="74" fill="url(#scanBeam)" transform="skewX(-24)"/></g></g>
-        <rect x="0.7" y="0.7" width="168.6" height="54.6" rx="27.3" stroke="url(#glassStroke)" stroke-width="1.4" />
-        <text x="9" y="34" fill="#FFFFFF" font-size="14" font-weight="500">Scroll for projects</text>
-        <circle cx="148" cy="28" r="14" fill="#FFFFFF" fill-opacity="0.13" />
-        <g transform="translate(8 0)">
-  <path
-    class="arrow-motion"
-    d="M140 22V32M136 28L140 32L144 28"
-    stroke="#FFFFFF"
-    stroke-width="1.4"
-    stroke-linecap="round"
-    stroke-linejoin="round"
-  />
-</g>
-      </g>
+      <g class="intro-1">
+        <text x="82" y="554" fill="#FFFFFF" fill-opacity=".56" font-size="12" font-weight="500">Explore selected projects below. Feel free to reach out.</text>
+        <g transform="translate(677 541)">
+          <text x="0" y="13" fill="#FFFFFF" fill-opacity=".8" font-size="11.5">Scroll for projects</text>
+          <circle cx="129" cy="9" r="12" fill="#FFFFFF" fill-opacity=".07"/>
+          <g transform="translate(129 9)"><path class="arrow-motion" d="M0 -5V5M-4 1L0 5L4 1" fill="none" stroke="#FFFFFF" stroke-opacity=".78" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></g>
+        </g>
       </g>
     </g>
 
-    <g class="11">
-    <text class="intro-1" x="156" y="495" fill="#FFFFFF" fill-opacity="0.56" font-size="13" font-weight="500" letter-spacing="0.5">Below are some of my projects. Feel free to reach out if you’re interested in.</text>
-  </g>
     <!-- animated bottom divider retained; lower information cards removed -->
-    <path d="M48 468H852" stroke="#FFFFFF" stroke-opacity="0.08"/>
-    <rect class="scan-line" x="48" y="466.5" width="120" height="3" rx="1.5" fill="url(#glassStroke)" opacity="0"/>
+    <path d="M48 526H852" stroke="#FFFFFF" stroke-opacity="0.08"/>
+    <rect class="scan-line" x="48" y="524.5" width="120" height="3" rx="1.5" fill="url(#glassStroke)" opacity="0"/>
   </g>
 </svg>
