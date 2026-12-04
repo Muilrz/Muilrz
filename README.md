@@ -2,15 +2,11 @@
   <img src="./assets/whoami.svg" width="100%" alt="Liu Ming — About Me" />
 </div>
 
-### Selected Work
+### Focus
 
-**[MetaInstrument Studio](https://github.com/Muilrz/Meta-Instrument-Studio)** · AI for Science  
-An AI-native platform for scientific instrument development, combining agent systems with engineering toolchains.  
-`Agent Harness` · `Context Engineering` · `Instrument Development`
-
-**Engineering Intelligence** · Huawei / OpenHarmony ArkUI  
-Repository-aware AI for software engineering, focusing on code review and autonomous unit-test development.  
-`Repository Intelligence` · `Code Agents` · `Trace & Evaluation`
+- **AI for Science**: agent systems for scientific instrument development and control software.
+- **Engineering Intelligence**: repository-aware code review and unit-test agents.
+- **Enterprise AI**: AI for design, channel operations and data platforms.
 
 ### Tech Stack
 
@@ -22,3 +18,5 @@ Repository-aware AI for software engineering, focusing on code review and autono
   <img src="https://img.shields.io/badge/TypeScript-0B1220?style=for-the-badge&logo=typescript&logoColor=3178C6" alt="TypeScript" />
   <img src="https://img.shields.io/badge/Linux-0B1220?style=for-the-badge&logo=linux&logoColor=CBD5E1" alt="Linux" />
 </p>
+
+<p align="center"><sub>Thanks for stopping by.</sub></p>
