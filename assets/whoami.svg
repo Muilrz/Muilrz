@@ -166,7 +166,7 @@
         <path d="M11 23V12L18 20L25 12V23" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
       </g>
 
-      <text class="serif" x="100" y="90" fill="#FFFFFF" font-size="24" font-weight="100" letter-spacing="-0.5" transform="translate(0 -15)" >Muil Gin</text>
+      <text class="serif" x="100" y="90" fill="#FFFFFF" font-size="24" font-weight="100" letter-spacing="-0.5" transform="translate(0 -15)" >Ming</text>
 
       <g transform="translate(740 43)">
         <rect width="102" height="46" rx="23" fill="url(#glassFill)"/>
